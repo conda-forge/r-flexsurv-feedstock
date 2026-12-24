@@ -3,7 +3,7 @@
 
 package:
   name: r-flexsurv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8e6084477639f0b71f1ecde0da7a875f209062427b5ee73406104e21fb2b1c30
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
